@@ -1,4 +1,4 @@
-# ☁️ AWS S3 File Manager
+# AWS S3 File Manager
 
 A cloud-native file management application built using **Python Flask**, **Amazon S3**, **AWS IAM**, and **Amazon EC2**. The application enables users to upload files through a web interface and securely stores them in an Amazon S3 bucket using the AWS SDK for Python (Boto3).
 
@@ -6,7 +6,7 @@ This project demonstrates practical cloud engineering concepts including AWS res
 
 ---
 
-## 📌 Project Overview
+## Project Overview
 
 The application provides a simple web interface where users can:
 
@@ -20,7 +20,7 @@ This project was built to gain hands-on experience with AWS cloud services and d
 
 ---
 
-# 🏗️ Architecture
+# Architecture
 
 ```
                 User
@@ -42,7 +42,7 @@ This project was built to gain hands-on experience with AWS cloud services and d
 
 ---
 
-# 🚀 Features
+# Features
 
 - Secure file upload to Amazon S3
 - Display uploaded files
@@ -56,7 +56,7 @@ This project was built to gain hands-on experience with AWS cloud services and d
 
 ---
 
-# 🛠️ Tech Stack
+# Tech Stack
 
 | Category | Technology |
 |----------|------------|
@@ -73,7 +73,7 @@ This project was built to gain hands-on experience with AWS cloud services and d
 
 ---
 
-# 📂 Project Structure
+# Project Structure
 
 ```
 aws-infrastructure-deployment
@@ -93,7 +93,7 @@ aws-infrastructure-deployment
 
 ---
 
-# ⚙️ AWS Services Used
+# AWS Services Used
 
 ### Amazon EC2
 
@@ -122,7 +122,7 @@ aws-infrastructure-deployment
 
 ---
 
-# 📦 Installation
+# Installation
 
 ## Clone Repository
 
@@ -193,7 +193,7 @@ http://localhost:5000
 
 ---
 
-# 🔒 Security
+# Security
 
 This repository **does not include**
 
@@ -219,7 +219,7 @@ Sensitive files are excluded using `.gitignore`.
 
 ---
 
-# 🎯 Learning Outcomes
+# Learning Outcomes
 
 Through this project I gained practical experience with:
 
@@ -235,7 +235,7 @@ Through this project I gained practical experience with:
 
 ---
 
-# 🚀 Future Improvements
+# Future Improvements
 
 - Delete files from S3
 - Download files
@@ -254,7 +254,7 @@ Through this project I gained practical experience with:
 
 - Integrated Amazon S3 object storage with a Py
 
-# 📚 Skills Demonstrated
+# Skills Demonstrated
 
 - AWS Cloud
 - EC2
