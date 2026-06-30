@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<title>AWS S3 File Manager</title>
+
+</head>
+
+<body>
+
+<h1>AWS S3 File Manager</h1>
+
+<form action="/upload" method="POST" enctype="multipart/form-data">
+
+<input type="file" name="file">
+
+<button type="submit">
+
+Upload
+
+</button>
+
+</form>
+
+<hr>
+
+<h2>Files</h2>
+
+<ul>
+
+{% for file in files %}
+
+<li>
+
+{{ file }}
+
+<a href="/download/{{file}}">
+
+Download
+
+</a>
+
+|
+
+<a href="/delete/{{file}}">
+
+Delete
+
+</a>
+
+</li>
+
+{% endfor %}
+
+</ul>
+
+</body>
+
+</html>
